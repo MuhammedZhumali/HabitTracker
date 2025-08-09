@@ -1,0 +1,85 @@
+[ {
+  "id" : "7de7cc69-e990-44e9-a907-1535f058279a",
+  "habitId" : "9fe778ba-285e-437b-a131-8e290168e3df",
+  "date" : "2025-08-03",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:22:59.985949995Z"
+}, {
+  "id" : "b2e05a2f-3b64-4195-8669-a0c6627688a1",
+  "habitId" : "9fe778ba-285e-437b-a131-8e290168e3df",
+  "date" : "2025-08-04",
+  "status" : "SKIP",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:23:01.556180140Z"
+}, {
+  "id" : "7c247374-7c8b-4c7b-b905-14c9f217fa01",
+  "habitId" : "9fe778ba-285e-437b-a131-8e290168e3df",
+  "date" : "2025-08-09",
+  "status" : "FAIL",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:23:03.251022562Z"
+}, {
+  "id" : "06d5f210-5765-445a-824b-16e706fd5216",
+  "habitId" : "e89e4681-d6bf-4301-8888-622b97edea7e",
+  "date" : "2025-08-08",
+  "status" : "SKIP",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:57:29.014539104Z"
+}, {
+  "id" : "6eb7278d-af25-4bf0-a9ac-4760f790c9f1",
+  "habitId" : "e89e4681-d6bf-4301-8888-622b97edea7e",
+  "date" : "2025-08-09",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:57:30.528836519Z"
+}, {
+  "id" : "a059499b-6c47-457f-b280-e7604941fdd2",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-09",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:29.647615385Z"
+}, {
+  "id" : "a6bf8267-8f14-4cd0-9645-9215c1252ab6",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-07-31",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:30.851998514Z"
+}, {
+  "id" : "975e80a0-8ccc-4e15-801c-339cd2380aa1",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-01",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:32.166657319Z"
+}, {
+  "id" : "bb8d4541-76cd-4126-bb4c-219c3845df90",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-02",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:33.149361318Z"
+}, {
+  "id" : "6ff15d64-86ee-4113-ace9-84fd5f8daea9",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-03",
+  "status" : "DONE",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:36.401888511Z"
+}, {
+  "id" : "2be1a309-5023-48e2-9c12-fef6aa2f7451",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-06",
+  "status" : "FAIL",
+  "note" : null,
+  "updatedAt" : "2025-08-09T16:59:38.040948718Z"
+}, {
+  "id" : "13faf278-a4ba-42f3-bbf5-e652b82f5105",
+  "habitId" : "825d76fb-a016-4491-869a-f0474c913610",
+  "date" : "2025-08-04",
+  "status" : "SKIP",
+  "note" : null,
+  "updatedAt" : "2025-08-09T17:00:00.840958435Z"
+} ]

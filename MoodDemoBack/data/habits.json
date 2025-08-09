@@ -1,0 +1,71 @@
+[ {
+  "id" : "9fe778ba-285e-437b-a131-8e290168e3df",
+  "title" : "Meditation",
+  "description" : "15 minutes of mindfulness",
+  "schedule" : "TUE,THU,SAT",
+  "createdAt" : "2025-08-09T15:05:21.861097884Z",
+  "archived" : false
+}, {
+  "id" : "7ca9c3aa-2f99-4bf1-97d2-4cdd417f2327",
+  "title" : "Morning Run",
+  "description" : "Run 3 km in the park",
+  "schedule" : "MON,WED,FRI",
+  "createdAt" : "2025-08-09T15:05:35.544201040Z",
+  "archived" : false
+}, {
+  "id" : "efd20d25-9fd6-4e73-8426-043a2630db4b",
+  "title" : "Morning Run",
+  "description" : "Run 3 km in the park",
+  "schedule" : "MON,WED,FRI",
+  "createdAt" : "2025-08-09T15:05:40.602315591Z",
+  "archived" : false
+}, {
+  "id" : "beb9b953-88e5-45f0-abe2-2e8ef6d2280c",
+  "title" : "Read Book",
+  "description" : "Read at least 10 pages",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T15:05:46.788709435Z",
+  "archived" : false
+}, {
+  "id" : "3ea2e9fa-cdb3-4b94-ba51-49096f1e768b",
+  "title" : "Drink Water",
+  "description" : "2 liters daily",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T15:05:52.428130058Z",
+  "archived" : false
+}, {
+  "id" : "e89e4681-d6bf-4301-8888-622b97edea7e",
+  "title" : "Gym Workout",
+  "description" : "Strength training session",
+  "schedule" : "MON,THU",
+  "createdAt" : "2025-08-09T15:05:57.023819884Z",
+  "archived" : false
+}, {
+  "id" : "5193d0bc-282d-482c-8bd5-d30f2d380d1a",
+  "title" : "sss",
+  "description" : "sss",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T15:55:36.473464284Z",
+  "archived" : false
+}, {
+  "id" : "c9e47e17-503c-45cb-a48a-4f77bd9c737f",
+  "title" : "sss",
+  "description" : "sss",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T15:59:08.124864450Z",
+  "archived" : false
+}, {
+  "id" : "34fa95c6-c33d-4d20-a330-0b87f6125ce2",
+  "title" : "sss",
+  "description" : "sss",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T16:03:51.284488285Z",
+  "archived" : false
+}, {
+  "id" : "825d76fb-a016-4491-869a-f0474c913610",
+  "title" : "sss",
+  "description" : "ss",
+  "schedule" : "DAILY",
+  "createdAt" : "2025-08-09T16:58:31.364958985Z",
+  "archived" : false
+} ]
